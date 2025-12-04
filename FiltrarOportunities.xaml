@@ -1,0 +1,677 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="FiltrarReports" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="FiltrarReports_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:njl="clr-namespace:Newtonsoft.Json.Linq;assembly=Newtonsoft.Json" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:sc="clr-namespace:System.ComponentModel;assembly=System.ComponentModel.TypeConverter" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:uga="clr-namespace:UiPath.GSuite.Activities;assembly=UiPath.GSuite.Activities" xmlns:ugage="clr-namespace:UiPath.GSuite.Activities.Gmail.Enums;assembly=UiPath.GSuite.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:upr="clr-namespace:UiPath.Platform.ResourceHandling;assembly=UiPath.Platform" xmlns:usau="clr-namespace:UiPath.Shared.Activities.Utils;assembly=UiPath.GSuite.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.UIAutomationNext</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.GSuite.Activities.Gmail.Enums</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>Microsoft.VisualBasic.CompilerServices</x:String>
+      <x:String>Microsoft</x:String>
+      <x:String>Newtonsoft.Json.Linq</x:String>
+      <x:String>Microsoft.Win32.SafeHandles</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>System.Net</x:String>
+      <x:String>System.Globalization</x:String>
+      <x:String>System.Configuration.Assemblies</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.CodeDom.Compiler</x:String>
+      <x:String>System.Buffers</x:String>
+      <x:String>System.Buffers.Text</x:String>
+      <x:String>System.Buffers.Binary</x:String>
+      <x:String>System.Threading</x:String>
+      <x:String>System.Threading.Tasks</x:String>
+      <x:String>System.Threading.Tasks.Sources</x:String>
+      <x:String>System.Text</x:String>
+      <x:String>System.Text.Unicode</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.Security.Principal</x:String>
+      <x:String>System.Security.Permissions</x:String>
+      <x:String>System.Security.Cryptography</x:String>
+      <x:String>System.Runtime</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Runtime.Remoting</x:String>
+      <x:String>System.Runtime.ExceptionServices</x:String>
+      <x:String>System.Runtime.ConstrainedExecution</x:String>
+      <x:String>System.Runtime.Versioning</x:String>
+      <x:String>System.Runtime.Loader</x:String>
+      <x:String>System.Runtime.Intrinsics</x:String>
+      <x:String>System.Runtime.Intrinsics.Wasm</x:String>
+      <x:String>System.Runtime.Intrinsics.Arm</x:String>
+      <x:String>System.Runtime.Intrinsics.X86</x:String>
+      <x:String>System.Runtime.InteropServices</x:String>
+      <x:String>System.Runtime.InteropServices.ObjectiveC</x:String>
+      <x:String>System.Runtime.InteropServices.Marshalling</x:String>
+      <x:String>System.Runtime.InteropServices.ComTypes</x:String>
+      <x:String>System.Runtime.CompilerServices</x:String>
+      <x:String>System.Resources</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Reflection.Metadata</x:String>
+      <x:String>System.Reflection.Emit</x:String>
+      <x:String>System.IO.Enumeration</x:String>
+      <x:String>System.Diagnostics.SymbolStore</x:String>
+      <x:String>System.Diagnostics.Contracts</x:String>
+      <x:String>System.Diagnostics.CodeAnalysis</x:String>
+      <x:String>System.Diagnostics.Tracing</x:String>
+      <x:String>System.Collections.Concurrent</x:String>
+      <x:String>Internal</x:String>
+      <x:String>System.CodeDom</x:String>
+      <x:String>Microsoft.CSharp</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Linq.Expressions.Interpreter</x:String>
+      <x:String>System.Dynamic</x:String>
+      <x:String>System.ComponentModel.Design.Serialization</x:String>
+      <x:String>System.Text.RegularExpressions</x:String>
+      <x:String>System.Security.Authentication.ExtendedProtection</x:String>
+      <x:String>System.Timers</x:String>
+      <x:String>System.ComponentModel.Design</x:String>
+      <x:String>System.Xml.Schema</x:String>
+      <x:String>System.Xml.Xsl</x:String>
+      <x:String>System.Xml.Xsl.Runtime</x:String>
+      <x:String>System.Xml.XPath</x:String>
+      <x:String>System.Xml.Resolvers</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>Microsoft.CodeAnalysis</x:String>
+      <x:String>Microsoft.VisualBasic.FileIO</x:String>
+      <x:String>System.Security.Authentication</x:String>
+      <x:String>System.Net.Cache</x:String>
+      <x:String>System.Net.NetworkInformation</x:String>
+      <x:String>System.Net.Security</x:String>
+      <x:String>System.Net.Sockets</x:String>
+      <x:String>Newtonsoft.Json</x:String>
+      <x:String>UiPath.Core.Activities.Orchestrator</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.Shared.Activities.Utils</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.GSuite.Activities</x:String>
+      <x:String>UiPath.Shared.Activities.ConnectionService.Contracts</x:String>
+      <x:String>Google.Apis.PeopleService.v1.Data</x:String>
+      <x:String>Google.Apis.Requests</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.GSuite.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable1</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.Watcher</AssemblyReference>
+      <AssemblyReference>System.IO.Packaging</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.AccessControl</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.DriveInfo</AssemblyReference>
+      <AssemblyReference>System.Linq.Async.Queryable</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>System.Linq.Parallel</AssemblyReference>
+      <AssemblyReference>System.Linq.Queryable</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualStudio.Validation</AssemblyReference>
+      <AssemblyReference>Newtonsoft.Json</AssemblyReference>
+      <AssemblyReference>System.Security.Cryptography</AssemblyReference>
+      <AssemblyReference>System.Security.Principal.Windows</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.Process</AssemblyReference>
+      <AssemblyReference>System.IO.MemoryMappedFiles</AssemblyReference>
+      <AssemblyReference>Microsoft.Win32.Registry</AssemblyReference>
+      <AssemblyReference>System.IO.Pipes</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>System.Net.Primitives</AssemblyReference>
+      <AssemblyReference>System.Net.HttpListener</AssemblyReference>
+      <AssemblyReference>System.Net.WebProxy</AssemblyReference>
+      <AssemblyReference>System.Net.NameResolution</AssemblyReference>
+      <AssemblyReference>System.Net.WebHeaderCollection</AssemblyReference>
+      <AssemblyReference>System.Net.WebClient</AssemblyReference>
+      <AssemblyReference>System.Net.Requests</AssemblyReference>
+      <AssemblyReference>System.Net.ServicePoint</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
+      <AssemblyReference>System.Threading.AccessControl</AssemblyReference>
+      <AssemblyReference>System.Threading</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Core</AssemblyReference>
+      <AssemblyReference>UiPath.Vision.Core</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>System.Threading.Tasks.Parallel</AssemblyReference>
+      <AssemblyReference>System.Text.Encoding.CodePages</AssemblyReference>
+      <AssemblyReference>System.Text.Encodings.Web</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.Security.Claims</AssemblyReference>
+      <AssemblyReference>System.Security.Cryptography.Pkcs</AssemblyReference>
+      <AssemblyReference>System.Security.Cryptography.ProtectedData</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Windows.Forms.Design</AssemblyReference>
+      <AssemblyReference>System.Runtime.CompilerServices.VisualC</AssemblyReference>
+      <AssemblyReference>System.Windows.Forms</AssemblyReference>
+      <AssemblyReference>System.Resources.Writer</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+      <AssemblyReference>Microsoft.PowerShell.Commands.Diagnostics</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.FileVersionInfo</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.PerformanceCounter</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.DiagnosticSource</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.TraceSource</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.EventLog</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.TextWriterTraceListener</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.StackTrace</AssemblyReference>
+      <AssemblyReference>System.Collections.Concurrent</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>System.Text.RegularExpressions</AssemblyReference>
+      <AssemblyReference>System.Net.Security</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Private.Xml.Linq</AssemblyReference>
+      <AssemblyReference>System.Xml.XPath.XDocument</AssemblyReference>
+      <AssemblyReference>Microsoft.CodeAnalysis.Features</AssemblyReference>
+      <AssemblyReference>System.Net.NetworkInformation</AssemblyReference>
+      <AssemblyReference>System.Net.Ping</AssemblyReference>
+      <AssemblyReference>System.Net.Sockets</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>netstandard</AssemblyReference>
+      <AssemblyReference>Google.Apis.PeopleService.v1</AssemblyReference>
+      <AssemblyReference>Google.Apis.Core</AssemblyReference>
+      <AssemblyReference>Google.Apis</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="FiltrarReports" sap:VirtualizedContainerService.HintSize="895.6,7521.6" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:Double" Name="Tentativas" />
+      <Variable x:TypeArguments="x:String" Name="orchestratorResponse" />
+      <Variable x:TypeArguments="scg:List(njl:JToken)" Name="filteredItems" />
+      <Variable x:TypeArguments="scg:IEnumerable(ui:QueueItem)" Name="queueItems">
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:String x:Key="SourceIdRef">GetQueueItems_1</x:String>
+            <x:String x:Key="SourcePropertyName">Result</x:String>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </Variable>
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Sequence sap2010:Annotation.AnnotationText="Esse Workflow vai realizar as seguintes funções:&#xD;&#xA;- Receber o nome da Queue que você quer retirar as informações&#xA;- Te dar 3 Chances de inserir um email válido, caso contrário encerra o Programa&#xA;- Coletar as informações de cada item da queue e filtrar por USA e Germany&#xA;- Responder o forms respeitando as condições&#xA;- Enviar um email ao final para a conta que respondeu o forms&#xA;" sap:VirtualizedContainerService.HintSize="659.2,7498.4" sap2010:WorkflowViewState.IdRef="Sequence_5">
+      <Sequence.Variables>
+        <Variable x:TypeArguments="x:String" Name="EmailFinal" />
+        <Variable x:TypeArguments="scg:List(ui:QueueItem)" Name="IsFiltrados" />
+        <Variable x:TypeArguments="x:String" Name="NomeQueue" />
+      </Sequence.Variables>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <ui:InputDialog Options="{x:Null}" OptionsString="{x:Null}" DisplayName="Input - Inserir nome da queue na variável" sap:VirtualizedContainerService.HintSize="625.6,273.6" sap2010:WorkflowViewState.IdRef="InputDialog_2" IsPassword="False" Label="Insira o nome da Queue que deseja extrair os dados" Title="Nome da queue" TopMost="False">
+        <ui:InputDialog.Result>
+          <OutArgument x:TypeArguments="x:String">[NomeQueue]</OutArgument>
+        </ui:InputDialog.Result>
+      </ui:InputDialog>
+      <ui:InterruptibleDoWhile CurrentIndex="{x:Null}" Condition="[Not Regex.IsMatch(EmailFinal, &quot;^[a-zA-Z0-9.!#$%&amp;'+/=?^_`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)$&quot;)]" DisplayName="Do While - Pergunta email válido 3 vezes" sap:VirtualizedContainerService.HintSize="625.6,856.8" sap2010:WorkflowViewState.IdRef="InterruptibleDoWhile_1">
+        <ui:InterruptibleDoWhile.Body>
+          <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="484.8,726.4" sap2010:WorkflowViewState.IdRef="Sequence_14">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ui:InputDialog Options="{x:Null}" OptionsString="{x:Null}" sap2010:Annotation.AnnotationText="Insere um email na variável caso seja um email validado pelo Regex" DisplayName="Input - Inserir email na variável" sap:VirtualizedContainerService.HintSize="451.2,322.4" sap2010:WorkflowViewState.IdRef="InputDialog_1" IsPassword="False" Label="Insira qual email deseja receber uma mensagem ao terminar de preencher o Forms (Email válido)" Title="Enviar Email" TopMost="False">
+              <ui:InputDialog.Result>
+                <OutArgument x:TypeArguments="x:String">[EmailFinal]</OutArgument>
+              </ui:InputDialog.Result>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </ui:InputDialog>
+            <If Condition="[Regex.IsMatch(EmailFinal, &quot;^[a-zA-Z0-9.!#$%&amp;'+/=?^_`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)$&quot;)]" DisplayName="If - Email Inválido Quebra" sap:VirtualizedContainerService.HintSize="451.2,344" sap2010:WorkflowViewState.IdRef="If_5">
+              <If.Then>
+                <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="449.6,116" sap2010:WorkflowViewState.IdRef="Sequence_24">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <ui:Break sap:VirtualizedContainerService.HintSize="416,52" sap2010:WorkflowViewState.IdRef="Break_4" />
+                </Sequence>
+              </If.Then>
+              <If.Else>
+                <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="449.6,94.4" sap2010:WorkflowViewState.IdRef="Sequence_25">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </Sequence>
+              </If.Else>
+            </If>
+          </Sequence>
+        </ui:InterruptibleDoWhile.Body>
+        <ui:InterruptibleDoWhile.MaxIterations>
+          <InArgument x:TypeArguments="x:Int32">
+            <Literal x:TypeArguments="x:Int32" sap2010:WorkflowViewState.IdRef="Literal`1_1" Value="3" />
+          </InArgument>
+        </ui:InterruptibleDoWhile.MaxIterations>
+      </ui:InterruptibleDoWhile>
+      <ui:GetQueueItems Duration="{x:Null}" From="{x:Null}" Priority="{x:Null}" Reference="{x:Null}" Skip="{x:Null}" TimeoutMS="{x:Null}" To="{x:Null}" Top="{x:Null}" DisplayName="Pega itens da fila" FilterStrategy="Equals" sap:VirtualizedContainerService.HintSize="625.6,175.2" sap2010:WorkflowViewState.IdRef="GetQueueItems_1" QueueItemStates="All" QueueName="[NomeQueue]" Result="[queueItems]" />
+      <Assign DisplayName="Assign - Itens da queue em uma variável" sap:VirtualizedContainerService.HintSize="625.6,174.4" sap2010:WorkflowViewState.IdRef="Assign_2">
+        <Assign.To>
+          <OutArgument x:TypeArguments="scg:List(ui:QueueItem)">[IsFiltrados]</OutArgument>
+        </Assign.To>
+        <Assign.Value>
+          <InArgument x:TypeArguments="scg:List(ui:QueueItem)">[queueItems.Where(Function(i) i.SpecificContent("Country").ToString() = "USA" OrElse i.SpecificContent("Country").ToString() = "Germany").ToList()]</InArgument>
+        </Assign.Value>
+      </Assign>
+      <ui:ForEach x:TypeArguments="ui:QueueItem" CurrentIndex="{x:Null}" DisplayName="For Each - Para cada item atual da fila executa o loop" sap:VirtualizedContainerService.HintSize="625.6,5264" sap2010:WorkflowViewState.IdRef="ForEach`1_5" Values="[IsFiltrados]">
+        <ui:ForEach.Body>
+          <ActivityAction x:TypeArguments="ui:QueueItem">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="ui:QueueItem" Name="currentQueueItem" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="624,5133.6" sap2010:WorkflowViewState.IdRef="Sequence_6">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <uix:NApplicationCard AttachMode="SingleWindow" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Never]" DisplayName="Edge Exercício Dev" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="590.4,5069.6" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" InteractionMode="DebuggerApi" OpenMode="[UiPath.UIAutomationNext.Enums.NAppOpenMode.IfNotOpen]" ScopeGuid="e8549e10-d81a-4394-887f-e127d2482ff2" Version="V2" WindowResize="Maximize">
+                <uix:NApplicationCard.Body>
+                  <ActivityAction x:TypeArguments="x:Object">
+                    <ActivityAction.Argument>
+                      <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                    </ActivityAction.Argument>
+                    <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="588.8,4872" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                      <Sequence.Variables>
+                        <Variable x:TypeArguments="x:Double" Name="ValorLimpo" />
+                      </Sequence.Variables>
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Escreve em 'ID'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="555.2,249.6" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="e8549e10-d81a-4394-887f-e127d2482ff2" Text="[currentQueueItem.SpecificContent(&quot;ID&quot;).ToString()]" Version="V5">
+                        <uix:NTypeInto.Target>
+                          <uix:TargetAnchorable BrowserURL="docs.google.com/forms/d/e/1FAIpQLSfeipT28tkGgCO7ARz7jd6LiTsORZQXjAOzeF4Uodai8W8R6A/viewform" CVScreenId="468eddcd-9e03-4a83-afd7-5a59d84ca429" ContentHash="KBCT0kD8vECf5G9CVyjOlA" CvElementArea="586, 474, 375, 40" CvType="InputBox" DesignTimeRectangle="591, 481, 369, 30" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='text' class='whsOnd zHQkBf' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="2ce2d9a1-7701-4771-a22e-92d8267e5f5b" InformativeScreenshot="1a72e416a34793d7787bda1bce76b67b.png" IsResponsive="True" Reference="3-CTWvlfJUGa2X2XvouTTQ/WnSIc4MIUUSn7p3t1vuJIw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='formulario dev' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                <uix:Target CVScreenId="468eddcd-9e03-4a83-afd7-5a59d84ca429" CvTextArea="589, 419, 20, 18" CvTextArgument="ID" CvType="Text" DesignTimeRectangle="591, 414, 18, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='i1' tag='SPAN' type='' class='M7eMe' aaname='ID' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='ID' /&gt;" Guid="eac29143-d0d8-492b-b75e-66970a7efadd" SearchSteps="FuzzySelector, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NTypeInto.Target>
+                      </uix:NTypeInto>
+                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Escreve em 'Account Name'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="555.2,249.6" sap2010:WorkflowViewState.IdRef="NTypeInto_4" InteractionMode="SameAsCard" ScopeIdentifier="e8549e10-d81a-4394-887f-e127d2482ff2" Text="[currentQueueItem.SpecificContent(&quot;Account Name&quot;).ToString()]" Version="V5">
+                        <uix:NTypeInto.Target>
+                          <uix:TargetAnchorable BrowserURL="docs.google.com/forms/d/e/1FAIpQLSfeipT28tkGgCO7ARz7jd6LiTsORZQXjAOzeF4Uodai8W8R6A/viewform" CVScreenId="468eddcd-9e03-4a83-afd7-5a59d84ca429" ContentHash="5msSl1CtTUeHDVPiBLO9aw" CvElementArea="587, 661, 375, 39" CvType="InputBox" DesignTimeRectangle="591, 668, 369, 30" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-labelledby='i6 i9' tag='INPUT' type='text' class='whsOnd zHQkBf' aaname='' matching:aria-labelledby='fuzzy' fuzzylevel:aria-labelledby='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="28e4089b-578a-4761-b3ac-f9a90f11ed81" InformativeScreenshot="b7ec518a42622665b9502afc23503c2f.png" IsResponsive="True" Reference="3-CTWvlfJUGa2X2XvouTTQ/AcoljPkfV0yF3byxLDhjwg" ScopeSelectorArgument="&lt;html app='msedge.exe' title='formulario dev' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                <uix:Target CVScreenId="468eddcd-9e03-4a83-afd7-5a59d84ca429" CvTextArea="587, 606, 137, 17" CvTextArgument="Account Name" CvType="Text" DesignTimeRectangle="591, 601, 132, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='i6' tag='SPAN' type='' class='M7eMe' aaname='Account Name' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Account Name' /&gt;" Guid="6b57961b-25b9-4635-a35d-a2ae4bb02e2e" SearchSteps="FuzzySelector, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NTypeInto.Target>
+                      </uix:NTypeInto>
+                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Escreve em 'Country'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="555.2,249.6" sap2010:WorkflowViewState.IdRef="NTypeInto_3" InteractionMode="SameAsCard" ScopeIdentifier="e8549e10-d81a-4394-887f-e127d2482ff2" Text="[currentQueueItem.SpecificContent(&quot;Country&quot;).ToString()]" Version="V5">
+                        <uix:NTypeInto.Target>
+                          <uix:TargetAnchorable BrowserURL="docs.google.com/forms/d/e/1FAIpQLSfeipT28tkGgCO7ARz7jd6LiTsORZQXjAOzeF4Uodai8W8R6A/viewform" CVScreenId="913723ba-6831-4951-96f6-3c59c06249f2" ContentHash="wTOOoqNPxE60bf5UPE6Tmg" CvElementArea="587, 597, 375, 40" CvType="InputBox" DesignTimeRectangle="591, 605, 369, 30" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-labelledby='i11 i14' tag='INPUT' type='text' class='whsOnd zHQkBf' aaname='' matching:aria-labelledby='fuzzy' fuzzylevel:aria-labelledby='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="fd89f651-f846-4201-9a6a-bbbcf6005b07" InformativeScreenshot="dd944b2ac91f65724837dcfc6a806df4.png" IsResponsive="True" Reference="3-CTWvlfJUGa2X2XvouTTQ/ermTNha4bUa2SjE-LnoJiw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='formulario dev' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                <uix:Target CVScreenId="913723ba-6831-4951-96f6-3c59c06249f2" CvTextArea="589, 542, 71, 22" CvTextArgument="Country" CvType="Text" DesignTimeRectangle="591, 538, 69, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='i11' tag='SPAN' type='' class='M7eMe' aaname='Country' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Country' /&gt;" Guid="3c93d49b-a46f-4f4c-82dc-a957f2002c3f" SearchSteps="FuzzySelector, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NTypeInto.Target>
+                      </uix:NTypeInto>
+                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Escreve em 'Quantity'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="555.2,249.6" sap2010:WorkflowViewState.IdRef="NTypeInto_2" InteractionMode="SameAsCard" ScopeIdentifier="e8549e10-d81a-4394-887f-e127d2482ff2" Text="[currentQueueItem.SpecificContent(&quot;Quantity&quot;).ToString()]" Version="V5">
+                        <uix:NTypeInto.Target>
+                          <uix:TargetAnchorable BrowserURL="docs.google.com/forms/d/e/1FAIpQLSfeipT28tkGgCO7ARz7jd6LiTsORZQXjAOzeF4Uodai8W8R6A/viewform" CVScreenId="d3e9f863-7270-41de-b905-f26dcefb3e9b" ContentHash="J_5MpIV4Z02xZdvjjVCDkw" CvElementArea="588, 660, 373, 39" CvType="InputBox" DesignTimeRectangle="591, 667, 369, 30" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-labelledby='i16 i19' tag='INPUT' type='text' class='whsOnd zHQkBf' aaname='' matching:aria-labelledby='fuzzy' fuzzylevel:aria-labelledby='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="0adb0b4c-ea2c-4102-b8e3-12929d7dcda4" InformativeScreenshot="6c0193cbb5c93af963d65bf9e8b1f068.png" IsResponsive="True" Reference="3-CTWvlfJUGa2X2XvouTTQ/A4E2_4W_kUSJhi8nw90XUA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='formulario dev' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                <uix:Target CVScreenId="d3e9f863-7270-41de-b905-f26dcefb3e9b" CvTextArea="589, 605, 76, 22" CvTextArgument="Quantity" CvType="Text" DesignTimeRectangle="591, 599, 74, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='i16' tag='SPAN' type='' class='M7eMe' aaname='Quantity' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Quantity' /&gt;" Guid="187b6662-cbe3-43cd-beff-ef2fb66447da" SearchSteps="FuzzySelector, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NTypeInto.Target>
+                      </uix:NTypeInto>
+                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Escreve em 'Stage'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="555.2,249.6" sap2010:WorkflowViewState.IdRef="NTypeInto_5" InteractionMode="SameAsCard" ScopeIdentifier="e8549e10-d81a-4394-887f-e127d2482ff2" Text="[currentQueueItem.SpecificContent(&quot;Stage&quot;).ToString()]" Version="V5">
+                        <uix:NTypeInto.Target>
+                          <uix:TargetAnchorable BrowserURL="docs.google.com/forms/d/e/1FAIpQLSfeipT28tkGgCO7ARz7jd6LiTsORZQXjAOzeF4Uodai8W8R6A/viewform" CVScreenId="d3e9f863-7270-41de-b905-f26dcefb3e9b" ContentHash="poSr75UeZkeljwF96zTnZA" CvElementArea="587, 847, 374, 40" CvType="InputBox" DesignTimeRectangle="591, 854, 369, 30" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-labelledby='i21 i24' tag='INPUT' type='text' class='whsOnd zHQkBf' aaname='' matching:aria-labelledby='fuzzy' fuzzylevel:aria-labelledby='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="34e65177-5691-4ae1-8f58-6b03afee6a3b" InformativeScreenshot="d0ce5dc33b6afcc63d9a24996517e1a1.png" IsResponsive="True" Reference="3-CTWvlfJUGa2X2XvouTTQ/B_oEnuaddkKkMJGqV21sWA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='formulario dev' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                <uix:Target CVScreenId="d3e9f863-7270-41de-b905-f26dcefb3e9b" CvTextArea="589, 792, 53, 21" CvTextArgument="Stage" CvType="Text" DesignTimeRectangle="591, 787, 51, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='i21' tag='SPAN' type='' class='M7eMe' aaname='Stage' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Stage' /&gt;" Guid="3aede0b3-f1b6-4d1c-9bbf-280eff3bfc15" SearchSteps="FuzzySelector, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NTypeInto.Target>
+                      </uix:NTypeInto>
+                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Escreve em 'Opportunity Owner'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="555.2,249.6" sap2010:WorkflowViewState.IdRef="NTypeInto_7" InteractionMode="SameAsCard" ScopeIdentifier="e8549e10-d81a-4394-887f-e127d2482ff2" Text="[currentQueueItem.SpecificContent(&quot;Opportunity Owner&quot;).ToString()]" Version="V5">
+                        <uix:NTypeInto.Target>
+                          <uix:TargetAnchorable BrowserURL="docs.google.com/forms/d/e/1FAIpQLSfeipT28tkGgCO7ARz7jd6LiTsORZQXjAOzeF4Uodai8W8R6A/viewform" CVScreenId="fd31bf86-6d72-45b0-8515-9a025351873d" ContentHash="KI_ecB1O_Umhrv-GOPjFdQ" CvElementArea="587, 658, 375, 41" CvType="InputBox" DesignTimeRectangle="591, 666, 369, 30" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-labelledby='i26 i29' tag='INPUT' type='text' class='whsOnd zHQkBf' aaname='' matching:aria-labelledby='fuzzy' fuzzylevel:aria-labelledby='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="9ae9c0e4-a224-437f-a2a8-6533de7b30a9" InformativeScreenshot="1df0d262560c98111fff2ea8d0c8aa89.png" IsResponsive="True" Reference="3-CTWvlfJUGa2X2XvouTTQ/JuTN-B5uS0idYxKQphfpyw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='formulario dev' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                <uix:Target CVScreenId="fd31bf86-6d72-45b0-8515-9a025351873d" CvTextArea="589, 604, 168, 22" CvTextArgument="Opportunity Owner" CvType="Text" DesignTimeRectangle="591, 599, 166, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='i26' tag='SPAN' type='' class='M7eMe' aaname='Opportunity Owner' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Opportunity Owner' /&gt;" Guid="88931177-c822-438e-a2b2-c888c9a6e43c" SearchSteps="FuzzySelector, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NTypeInto.Target>
+                      </uix:NTypeInto>
+                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Escreve em 'Sales Price'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="555.2,249.6" sap2010:WorkflowViewState.IdRef="NTypeInto_6" InteractionMode="SameAsCard" ScopeIdentifier="e8549e10-d81a-4394-887f-e127d2482ff2" Text="[System.Text.RegularExpressions.Regex.Replace(&#xA;    currentQueueItem.SpecificContent(&quot;Unit Sales Price&quot;).ToString(),&#xA;    &quot;[^\d]&quot;,&#xA;    &quot;&quot;&#xA;)]" Version="V5">
+                        <uix:NTypeInto.Target>
+                          <uix:TargetAnchorable BrowserURL="docs.google.com/forms/d/e/1FAIpQLSe8bucitMAeb-ELVbYmYodNJsgQs5P5wRXHT68lqFx79a6-Qg/viewform" CVScreenId="f6c0da22-b67e-4137-b169-3dfc73b1960e" ContentHash="l-yglEufBEizzKi2W6V-Zw" CvElementArea="587, 542, 374, 38" CvType="InputBox" DesignTimeRectangle="591, 548, 369, 30" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-labelledby='i31 i34' tag='INPUT' type='text' class='whsOnd zHQkBf' aaname='' matching:aria-labelledby='fuzzy' fuzzylevel:aria-labelledby='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="765e29f4-860b-4ee0-80a5-c05585c1bd93" InformativeScreenshot="e714dd7a5040fc6140bd38395b7e5714.png" Reference="3-CTWvlfJUGa2X2XvouTTQ/-KWnpjbOCkqUmc5-sOZXOw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Exercício DEV - UIPATH' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="2">
+                                <uix:Target CVScreenId="f6c0da22-b67e-4137-b169-3dfc73b1960e" CvTextArea="589, 452, 141, 18" CvTextArgument="Unit Sales Price" CvType="Text" DesignTimeRectangle="591, 448, 139, 30" FuzzySelectorArgument="&lt;webctrl parentid='i31' tag='SPAN' type='' class='M7eMe' aaname='Unit Sales Price' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Unit Sales Price' /&gt;" Guid="c624bd2c-b17f-42bb-a0a4-b51026cd93e6" SearchSteps="FuzzySelector, CV" />
+                                <uix:Target CVScreenId="f6c0da22-b67e-4137-b169-3dfc73b1960e" CvTextArea="587, 486, 146, 20" CvTextArgument="Apenas O numero" CvType="Text" DesignTimeRectangle="591, 483, 143, 27" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='i32' tag='DIV' type='' class='gubaDc OIC90c RjsPE' aaname='Apenas o numero' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Apenas o numero' /&gt;" Guid="9b1e2911-d925-449a-9cbd-09a4c74f9cd0" SearchSteps="FuzzySelector, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NTypeInto.Target>
+                      </uix:NTypeInto>
+                      <Assign sap2010:Annotation.AnnotationText="Limpa o valor deixando só com números&#xD;&#xA;" DisplayName="Assign - Limpa o valor" sap:VirtualizedContainerService.HintSize="555.2,223.2" sap2010:WorkflowViewState.IdRef="Assign_3">
+                        <Assign.To>
+                          <OutArgument x:TypeArguments="x:Double">[ValorLimpo]</OutArgument>
+                        </Assign.To>
+                        <Assign.Value>
+                          <InArgument x:TypeArguments="x:Double">[CDbl(System.Text.RegularExpressions.Regex.Replace(currentQueueItem.SpecificContent("Total Price").ToString, "[^\d]", ""))]</InArgument>
+                        </Assign.Value>
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </Assign>
+                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Escreve em 'Total Price'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="555.2,249.6" sap2010:WorkflowViewState.IdRef="NTypeInto_8" InteractionMode="SameAsCard" ScopeIdentifier="e8549e10-d81a-4394-887f-e127d2482ff2" Text="[ValorLimpo.ToString]" Version="V5">
+                        <uix:NTypeInto.Target>
+                          <uix:TargetAnchorable BrowserURL="docs.google.com/forms/d/e/1FAIpQLSfeipT28tkGgCO7ARz7jd6LiTsORZQXjAOzeF4Uodai8W8R6A/viewform" CVScreenId="bf008cb7-71a5-43a7-b67f-d35f28a1bc75" ContentHash="zUelNZNzRUGZNoXwH8b_Xw" CvElementArea="587, 893, 373, 39" CvType="InputBox" DesignTimeRectangle="591, 898, 369, 30" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-labelledby='i36 i39' tag='INPUT' type='text' class='whsOnd zHQkBf' aaname='' matching:aria-labelledby='fuzzy' fuzzylevel:aria-labelledby='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="6883efba-7a8e-40b9-9c96-9647a33f8ee9" InformativeScreenshot="4dd9b9f87faa8fcc52b7bf855e36d0de.png" Reference="3-CTWvlfJUGa2X2XvouTTQ/ZwKQ0O1eBEmyJ0D_15ioJQ" ScopeSelectorArgument="&lt;html app='msedge.exe' title='formulario dev' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="2">
+                                <uix:Target CVScreenId="bf008cb7-71a5-43a7-b67f-d35f28a1bc75" CvTextArea="589, 839, 144, 21" CvTextArgument="Apenas o número" CvType="Text" DesignTimeRectangle="591, 810, 143, 50" FuzzySelectorArgument="&lt;webctrl id='i37' tag='DIV' type='' class='gubaDc OIC90c RjsPE' aaname='Apenas o número' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Apenas o número' /&gt;" Guid="37080ceb-3ecf-49e2-93d3-91d285bd83cc" SearchSteps="FuzzySelector, CV" />
+                                <uix:Target CVScreenId="bf008cb7-71a5-43a7-b67f-d35f28a1bc75" CvTextArea="589, 781, 97, 18" CvTextArgument="Total Price" CvType="Text" DesignTimeRectangle="591, 776, 94, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='i36' tag='SPAN' type='' class='M7eMe' aaname='Total Price' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Total Price' /&gt;" Guid="5b036e5c-fc90-4060-8f0d-5ce8a84c8866" SearchSteps="FuzzySelector, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NTypeInto.Target>
+                      </uix:NTypeInto>
+                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Escreve em 'List Price'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="555.2,249.6" sap2010:WorkflowViewState.IdRef="NTypeInto_9" InteractionMode="SameAsCard" ScopeIdentifier="e8549e10-d81a-4394-887f-e127d2482ff2" Text="[System.Text.RegularExpressions.Regex.Replace(&#xA;    currentQueueItem.SpecificContent(&quot;List Price&quot;).ToString(),&#xA;    &quot;[^\d]&quot;,&#xA;    &quot;&quot;&#xA;)]" Version="V5">
+                        <uix:NTypeInto.Target>
+                          <uix:TargetAnchorable BrowserURL="docs.google.com/forms/d/e/1FAIpQLSe8bucitMAeb-ELVbYmYodNJsgQs5P5wRXHT68lqFx79a6-Qg/viewform" CVScreenId="65ee9ca6-3d53-4a86-84d5-db871530e266" ContentHash="jjsr9Muv4UK1Ltq8coDN_g" CvElementArea="586, 415, 375, 40" CvType="InputBox" DesignTimeRectangle="591, 424, 369, 30" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-labelledby='i41 i44' tag='INPUT' type='text' class='whsOnd zHQkBf' aaname='' matching:aria-labelledby='fuzzy' fuzzylevel:aria-labelledby='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="df31fd99-f4a6-47a1-ad08-4616a661aec9" InformativeScreenshot="a9b42ede2ed5253ab595839a3210ef76.png" IsResponsive="True" Reference="3-CTWvlfJUGa2X2XvouTTQ/TuLOEYt-AEi03RZWQj3maA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Exercício DEV - UIPATH' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="2">
+                                <uix:Target CVScreenId="65ee9ca6-3d53-4a86-84d5-db871530e266" CvTextArea="587, 362, 146, 20" CvTextArgument="Apenas O numero" CvType="Text" DesignTimeRectangle="591, 359, 143, 27" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='i42' tag='DIV' type='' class='gubaDc OIC90c RjsPE' aaname='Apenas o numero' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Apenas o numero' /&gt;" Guid="aadcd78b-69c3-4f89-9306-0619e7b3558a" SearchSteps="FuzzySelector, CV" />
+                                <uix:Target CVScreenId="65ee9ca6-3d53-4a86-84d5-db871530e266" CvTextArea="589, 329, 84, 18" CvTextArgument="List Price" CvType="Text" DesignTimeRectangle="591, 324, 82, 30" FuzzySelectorArgument="&lt;webctrl parentid='i41' tag='SPAN' type='' class='M7eMe' aaname='List Price' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='List Price' /&gt;" Guid="1dd34142-8341-4a7e-9359-2865b9e81205" SearchSteps="FuzzySelector, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NTypeInto.Target>
+                      </uix:NTypeInto>
+                      <If sap2010:Annotation.AnnotationText="Verifica se o Valor da oportunidade é maior que 10000" Condition="[ValorLimpo &gt; 10000]" DisplayName="If " sap:VirtualizedContainerService.HintSize="555.2,679.2" sap2010:WorkflowViewState.IdRef="If_1">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <If.Then>
+                          <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="449.6,252.8" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Sim'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,188.8" sap2010:WorkflowViewState.IdRef="NClick_2" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="e8549e10-d81a-4394-887f-e127d2482ff2" Version="V5">
+                              <uix:NClick.Target>
+                                <uix:TargetAnchorable BrowserURL="docs.google.com/forms/d/e/1FAIpQLSfeipT28tkGgCO7ARz7jd6LiTsORZQXjAOzeF4Uodai8W8R6A/viewform" CVScreenId="97b74678-e97d-4d0e-bc1e-d17e8f0b4961" ContentHash="ezlvP-yq7kWmqGz9FO9Bwg" CvElementArea="587, 504, 31, 32" CvType="RadioButton" DesignTimeRectangle="591, 507, 25, 25" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;form&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;span&amp;gt;div&amp;gt;div&amp;gt;label&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='i51' tag='DIV' /&gt;" Guid="58eba809-75e2-4fae-b575-c33d46ef350b" InformativeScreenshot="6f8ae56a87ed734d906ad1d8a0f6ce2d.png" Reference="3-CTWvlfJUGa2X2XvouTTQ/U15jteU5U0S-zBIx-Xb9aw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='formulario dev' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                  <uix:TargetAnchorable.Anchors>
+                                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                      <uix:Target CVScreenId="97b74678-e97d-4d0e-bc1e-d17e8f0b4961" CvTextArea="629, 510, 32, 17" CvTextArgument="Sim" CvType="Text" DesignTimeRectangle="631, 507, 31, 25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Sim' tag='SPAN' type='' class='aDTYNe snByac OvPDhc OIC90c' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Sim' /&gt;" Guid="0b602af0-0ef0-4c8e-add6-46952aa766ba" SearchSteps="FuzzySelector, CV" />
+                                    </scg:List>
+                                  </uix:TargetAnchorable.Anchors>
+                                </uix:TargetAnchorable>
+                              </uix:NClick.Target>
+                            </uix:NClick>
+                          </Sequence>
+                        </If.Then>
+                        <If.Else>
+                          <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="449.6,252.8" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Não'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,188.8" sap2010:WorkflowViewState.IdRef="NClick_3" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="e8549e10-d81a-4394-887f-e127d2482ff2" Version="V5">
+                              <uix:NClick.Target>
+                                <uix:TargetAnchorable BrowserURL="docs.google.com/forms/d/e/1FAIpQLSfeipT28tkGgCO7ARz7jd6LiTsORZQXjAOzeF4Uodai8W8R6A/viewform" CVScreenId="32204479-e621-434c-a4d3-bf369f6ab8b8" ContentHash="CkzX7HAYxEmKiHmRHxpMvQ" CvElementArea="588, 555, 31, 31" CvType="RadioButton" DesignTimeRectangle="591, 557, 25, 25" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;form&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;span&amp;gt;div&amp;gt;div&amp;gt;label&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='i54' tag='DIV' /&gt;" Guid="1d600f6e-32ad-48ca-a57a-fb6411544f4a" InformativeScreenshot="933c3fcba77561ad602993fa8f66b18e.png" Reference="3-CTWvlfJUGa2X2XvouTTQ/L7nSHpEnH0W7jIMh0RNYYg" ScopeSelectorArgument="&lt;html app='msedge.exe' title='formulario dev' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                  <uix:TargetAnchorable.Anchors>
+                                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                      <uix:Target CVScreenId="32204479-e621-434c-a4d3-bf369f6ab8b8" CvTextArea="629, 560, 35, 16" CvTextArgument="Não" CvType="Text" DesignTimeRectangle="631, 557, 33, 25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Não' tag='SPAN' type='' class='aDTYNe snByac OvPDhc OIC90c' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Não' /&gt;" Guid="1b225075-502f-4abf-ae49-d042bee2a81e" SearchSteps="FuzzySelector, CV" />
+                                    </scg:List>
+                                  </uix:TargetAnchorable.Anchors>
+                                </uix:TargetAnchorable>
+                              </uix:NClick.Target>
+                            </uix:NClick>
+                          </Sequence>
+                        </If.Else>
+                      </If>
+                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Escreve 'Qual Moeda'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="555.2,249.6" sap2010:WorkflowViewState.IdRef="NTypeInto_10" InteractionMode="SameAsCard" ScopeIdentifier="e8549e10-d81a-4394-887f-e127d2482ff2" Text="[System.Text.RegularExpressions.Regex.Replace(&#xA;    currentQueueItem.SpecificContent(&quot;List Price&quot;).ToString(),&#xA;    &quot;[\d, ]&quot;,&#xA;    &quot;&quot;&#xA;)]" Version="V5">
+                        <uix:NTypeInto.Target>
+                          <uix:TargetAnchorable BrowserURL="docs.google.com/forms/d/e/1FAIpQLSfeipT28tkGgCO7ARz7jd6LiTsORZQXjAOzeF4Uodai8W8R6A/viewform" CVScreenId="befd163b-ddf1-410d-8c1c-96fa3dc78d7c" ContentHash="dv2M4NgL60-792mBVXb7YQ" CvElementArea="585, 537, 376, 40" CvType="InputBox" DesignTimeRectangle="591, 544, 369, 30" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-labelledby='i57 i60' tag='INPUT' type='text' class='whsOnd zHQkBf' aaname='' matching:aria-labelledby='fuzzy' fuzzylevel:aria-labelledby='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="d967df18-8ce5-4148-9c01-09cb8b13fd66" InformativeScreenshot="da4b2743f3adfeea58544cdb0bae2109.png" Reference="3-CTWvlfJUGa2X2XvouTTQ/GV5OcqZXZEGLQzjR9M83rA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='formulario dev' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="2">
+                                <uix:Target CVScreenId="befd163b-ddf1-410d-8c1c-96fa3dc78d7c" CvTextArea="589, 485, 74, 17" CvTextArgument="Ex: JPY..." CvType="Text" DesignTimeRectangle="591, 457, 283, 50" FuzzySelectorArgument="&lt;webctrl id='i58' tag='DIV' type='' class='gubaDc OIC90c RjsPE' aaname='Ex: JPY...' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Ex: JPY...' /&gt;" Guid="fc33d265-243f-49c4-b42e-0c03f3087562" SearchSteps="FuzzySelector, CV" />
+                                <uix:Target CVScreenId="befd163b-ddf1-410d-8c1c-96fa3dc78d7c" CvTextArea="589, 427, 286, 22" CvTextArgument="Qual a moeda da oportunidade?" CvType="Text" DesignTimeRectangle="591, 422, 283, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='i57' tag='SPAN' type='' class='M7eMe' aaname='Qual a moeda da oportunidade?' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Qual a moeda da oportunidade?' /&gt;" Guid="9ee35bac-eca5-4ba8-8bb6-5ffafd7bd124" SearchSteps="FuzzySelector, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NTypeInto.Target>
+                      </uix:NTypeInto>
+                      <ui:IfElseIfV2 sap2010:Annotation.AnnotationText="Verifica se o Status ta 'Closed Won' 'Closed Lost' 'Proposal, Negotiation, Discovery etc.'" Condition="[currentQueueItem.SpecificContent(&quot;Stage&quot;).ToString() = &quot;Closed Won&quot;]" DisplayName="Else If" sap:VirtualizedContainerService.HintSize="555.2,1023.2" sap2010:WorkflowViewState.IdRef="IfElseIfV2_1">
+                        <ui:IfElseIfV2.Else>
+                          <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="553.6,252.8" sap2010:WorkflowViewState.IdRef="Sequence_11">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Em Aberto'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="520,188.8" sap2010:WorkflowViewState.IdRef="NClick_6" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="e8549e10-d81a-4394-887f-e127d2482ff2" Version="V5">
+                              <uix:NClick.Target>
+                                <uix:TargetAnchorable BrowserURL="docs.google.com/forms/d/e/1FAIpQLSfeipT28tkGgCO7ARz7jd6LiTsORZQXjAOzeF4Uodai8W8R6A/viewform" CVScreenId="63efdb7f-5841-460a-a932-c69fc95b7cc0" ContentHash="SwI9ZTlSk0GdfbnUnH01qA" CvElementArea="587, 665, 31, 31" CvType="RadioButton" DesignTimeRectangle="591, 667, 25, 25" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;form&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;span&amp;gt;div&amp;gt;div&amp;gt;label&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='i73' tag='DIV' /&gt;" Guid="bed566c1-8167-49b4-a338-6e179b6c2323" InformativeScreenshot="84d9b80733f2ea746c9bead0450fe102.png" Reference="3-CTWvlfJUGa2X2XvouTTQ/EH7yBj8orUGltloO9-MwZg" ScopeSelectorArgument="&lt;html app='msedge.exe' title='formulario dev' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                  <uix:TargetAnchorable.Anchors>
+                                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                      <uix:Target CVScreenId="63efdb7f-5841-460a-a932-c69fc95b7cc0" CvTextArea="629, 670, 87, 16" CvTextArgument="Em Aberto" CvType="Text" DesignTimeRectangle="631, 667, 85, 25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Em Aberto' tag='SPAN' type='' class='aDTYNe snByac OvPDhc OIC90c' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Em Aberto' /&gt;" Guid="49481be2-fa48-47e0-bb7e-9c8a03b870c3" SearchSteps="FuzzySelector, CV" />
+                                    </scg:List>
+                                  </uix:TargetAnchorable.Anchors>
+                                </uix:TargetAnchorable>
+                              </uix:NClick.Target>
+                            </uix:NClick>
+                          </Sequence>
+                        </ui:IfElseIfV2.Else>
+                        <ui:IfElseIfV2.ElseIfs>
+                          <sc:BindingList x:TypeArguments="ui:IfElseIfBlock" AllowEdit="True" AllowNew="True" AllowRemove="True" RaiseListChangedEvents="True">
+                            <ui:IfElseIfBlock BlockType="ElseIf" Condition="[currentQueueItem.SpecificContent(&quot;Stage&quot;).ToString() = &quot;Closed Lost&quot;]" DisplayName="If else if block" sap2010:WorkflowViewState.IdRef="IfElseIfBlock_1">
+                              <ui:IfElseIfBlock.Then>
+                                <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="553.6,252.8" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Perdida'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="520,188.8" sap2010:WorkflowViewState.IdRef="NClick_5" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="e8549e10-d81a-4394-887f-e127d2482ff2" Version="V5">
+                                    <uix:NClick.Target>
+                                      <uix:TargetAnchorable BrowserURL="docs.google.com/forms/d/e/1FAIpQLSfeipT28tkGgCO7ARz7jd6LiTsORZQXjAOzeF4Uodai8W8R6A/viewform" CVScreenId="63efdb7f-5841-460a-a932-c69fc95b7cc0" ContentHash="_rKd_d3zaEOhl3TI5oFGZQ" CvElementArea="587, 614, 32, 31" CvType="RadioButton" DesignTimeRectangle="591, 617, 25, 25" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;form&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;span&amp;gt;div&amp;gt;div&amp;gt;label&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='i70' tag='DIV' /&gt;" Guid="08f0824a-5418-4ba4-a549-d655bc7f73aa" InformativeScreenshot="a75c8daf7d3a7275b4dc2a9c037da2c0.png" Reference="3-CTWvlfJUGa2X2XvouTTQ/KvWCbyeJskqjpNejfwIHZw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='formulario dev' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                        <uix:TargetAnchorable.Anchors>
+                                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                            <uix:Target CVScreenId="63efdb7f-5841-460a-a932-c69fc95b7cc0" CvTextArea="629, 619, 63, 18" CvTextArgument="Perdida" CvType="Text" DesignTimeRectangle="631, 617, 62, 25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Perdida' tag='SPAN' type='' class='aDTYNe snByac OvPDhc OIC90c' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Perdida' /&gt;" Guid="2ffbae7b-830d-4de7-acd9-d0b517e97322" SearchSteps="FuzzySelector, CV" />
+                                          </scg:List>
+                                        </uix:TargetAnchorable.Anchors>
+                                      </uix:TargetAnchorable>
+                                    </uix:NClick.Target>
+                                  </uix:NClick>
+                                </Sequence>
+                              </ui:IfElseIfBlock.Then>
+                            </ui:IfElseIfBlock>
+                          </sc:BindingList>
+                        </ui:IfElseIfV2.ElseIfs>
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <ui:IfElseIfV2.Then>
+                          <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="553.6,252.8" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Ganha'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="520,188.8" sap2010:WorkflowViewState.IdRef="NClick_4" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="e8549e10-d81a-4394-887f-e127d2482ff2" Version="V5">
+                              <uix:NClick.Target>
+                                <uix:TargetAnchorable BrowserURL="docs.google.com/forms/d/e/1FAIpQLSfeipT28tkGgCO7ARz7jd6LiTsORZQXjAOzeF4Uodai8W8R6A/viewform" CVScreenId="63efdb7f-5841-460a-a932-c69fc95b7cc0" ContentHash="cZFFnJK7UUOwUw15dgz7jQ" CvElementArea="587, 564, 31, 32" CvType="RadioButton" DesignTimeRectangle="591, 567, 25, 25" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;form&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;span&amp;gt;div&amp;gt;div&amp;gt;label&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='i67' tag='DIV' /&gt;" Guid="4e7e39ce-8412-4a06-ad48-808c0b0d05e5" InformativeScreenshot="708c27aacd5c981e8dce5ced58bcaba9.png" Reference="3-CTWvlfJUGa2X2XvouTTQ/7qwTLx23bUiK_Lxt3YE5xg" ScopeSelectorArgument="&lt;html app='msedge.exe' title='formulario dev' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                  <uix:TargetAnchorable.Anchors>
+                                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                      <uix:Target CVScreenId="63efdb7f-5841-460a-a932-c69fc95b7cc0" CvTextArea="629, 569, 53, 18" CvTextArgument="Ganha" CvType="Text" DesignTimeRectangle="631, 567, 52, 25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Ganha' tag='SPAN' type='' class='aDTYNe snByac OvPDhc OIC90c' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Ganha' /&gt;" Guid="6717ca6b-8e17-46b9-a0d6-531a8ede9e6c" SearchSteps="FuzzySelector, CV" />
+                                    </scg:List>
+                                  </uix:TargetAnchorable.Anchors>
+                                </uix:TargetAnchorable>
+                              </uix:NClick.Target>
+                            </uix:NClick>
+                          </Sequence>
+                        </ui:IfElseIfV2.Then>
+                      </ui:IfElseIfV2>
+                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Clica 'Enviar'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="555.2,197.6" sap2010:WorkflowViewState.IdRef="NClick_9" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="e8549e10-d81a-4394-887f-e127d2482ff2" Version="V5">
+                        <uix:NClick.Target>
+                          <uix:TargetAnchorable BrowserURL="docs.google.com/forms/d/e/1FAIpQLSfeipT28tkGgCO7ARz7jd6LiTsORZQXjAOzeF4Uodai8W8R6A/viewform" CVScreenId="977a4ce5-5bc5-4edc-8c86-b8f4cb5117e4" ContentHash="iufy1WFoKUm1YLf-2ukRig" CvElementArea="557, 749, 115, 48" CvTextArea="587, 762, 55, 18" CvTextArgument="Enviar" CvType="Button" DesignTimeRectangle="559, 750, 112, 45" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;form&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;span' tag='SPAN' /&gt;" Guid="1a79a459-201d-490c-af7f-2c4fd8343129" InformativeScreenshot="5dd9e1dbfa1261f833ced939122529bf.png" Reference="3-CTWvlfJUGa2X2XvouTTQ/NQXTSfs8E0eDC2c_I0tQXQ" ScopeSelectorArgument="&lt;html app='msedge.exe' title='formulario dev' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                <uix:Target CVScreenId="977a4ce5-5bc5-4edc-8c86-b8f4cb5117e4" CvTextArea="1197, 764, 152, 20" CvTextArgument="Limpar formulário" CvType="Text" DesignTimeRectangle="1199, 750, 151, 45" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Limpar formulário' tag='SPAN' type='' class='NPEfkd RveJvd snByac' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Limpar formulário' /&gt;" Guid="6ce8eff2-98b3-48e2-a350-af3999444da8" SearchSteps="FuzzySelector, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NClick.Target>
+                      </uix:NClick>
+                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Clica 'Enviar outra resposta'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="555.2,188.8" sap2010:WorkflowViewState.IdRef="NClick_10" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="e8549e10-d81a-4394-887f-e127d2482ff2" Version="V5">
+                        <uix:NClick.Target>
+                          <uix:TargetAnchorable BrowserURL="docs.google.com/forms/u/0/d/e/1FAIpQLSfeipT28tkGgCO7ARz7jd6LiTsORZQXjAOzeF4Uodai8W8R6A/formResponse" CVScreenId="30ecd502-617f-46bf-a349-2c34e2d4f09c" ContentHash="hYQ-m0GzJ0CfZ-2KhYaLqg" CvTextArea="599, 347, 166, 21" CvTextArgument="Enviar outra resposta" CvType="Text" DesignTimeRectangle="600, 346, 165, 21" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='A' /&gt;" Guid="0e482f8c-6d09-4a6a-a096-4d7e96c10bdd" InformativeScreenshot="a45c7d0735a137993db73f3776dd9f8e.png" Reference="3-CTWvlfJUGa2X2XvouTTQ/ipOHy98mWk-aRydOz0bErw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='formulario dev' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+                        </uix:NClick.Target>
+                      </uix:NClick>
+                    </Sequence>
+                  </ActivityAction>
+                </uix:NApplicationCard.Body>
+                <uix:NApplicationCard.OCREngine>
+                  <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                    <ActivityFunc.Argument>
+                      <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                    </ActivityFunc.Argument>
+                  </ActivityFunc>
+                </uix:NApplicationCard.OCREngine>
+                <uix:NApplicationCard.TargetApp>
+                  <uix:TargetApp Area="-9, -9, 1938, 1038" BrowserType="Edge" ContentHash="tc0pcww7QkWFSQhH06akRw" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1MAAA6mAAADqYAAAXb5JfxUYAAAAJcEhZcwAACxIAAAsSAdLdfvwAAABESURBVDhPY0i32n4g3Wr7fzLxfgYsgiThQWYADCCzsQHaGUAOpq4LkBXgAzgNIAdT1wXICvABnAaQgweHAfvRBUnAuwEl0a7q96YPWgAAAABJRU5ErkJggg==" InformativeScreenshot="bee85b772236d36b8162534c2e30d356.jpg" Reference="3-CTWvlfJUGa2X2XvouTTQ/okUv9JcfP0qs-ANISkT4uQ" Selector="&lt;html app='msedge.exe' title='Exercício DEV - UIPATH' /&gt;" Url="https://docs.google.com/forms/d/e/1FAIpQLSe8bucitMAeb-ELVbYmYodNJsgQs5P5wRXHT68lqFx79a6-Qg/viewform" Version="V2">
+                    <uix:TargetApp.Arguments>
+                      <InArgument x:TypeArguments="x:String" />
+                    </uix:TargetApp.Arguments>
+                    <uix:TargetApp.WorkingDirectory>
+                      <InArgument x:TypeArguments="x:String" />
+                    </uix:TargetApp.WorkingDirectory>
+                  </uix:TargetApp>
+                </uix:NApplicationCard.TargetApp>
+              </uix:NApplicationCard>
+            </Sequence>
+          </ActivityAction>
+        </ui:ForEach.Body>
+      </ui:ForEach>
+      <uga:SendEmailConnections ArgumentAttachmentPaths="{x:Null}" ArgumentAttachments="{x:Null}" AttachmentPaths="{x:Null}" Bcc="{x:Null}" Cc="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" ReplyTo="{x:Null}" SingleAttachment="{x:Null}" TextBody="{x:Null}" sap2010:Annotation.AnnotationText="Envia um email informando o fim do processo para o email inserido na variável EmailFinal&#xD;&#xA;" AttachmentInputMode="UseExisting" AuthScopesInvalid="False" Body="[string.Format(&quot;&lt;P&gt;&lt;SPAN&gt;Processo solicitado de envio de oportunidades pelo forms conclu&amp;#237;do!&lt;/SPAN&gt;&lt;BR/&gt;&lt;BR/&gt;&lt;SPAN&gt;At.te&lt;/SPAN&gt;&lt;BR/&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Jo&amp;#227;o Victor&lt;/SPAN&gt;&lt;/P&gt;&quot;)]" ConnectionId="2ca9141e-d548-4a1f-8b6d-9bec858f57cf" DisplayName="Envia Email" sap:VirtualizedContainerService.HintSize="625.6,544.8" sap2010:WorkflowViewState.IdRef="SendEmailConnections_3" Importance="Normal" InputType="HTML" SaveAsDraft="False" Subject="Processo Concluído" To="[{ EmailFinal }]" UseConnectionService="True">
+        <uga:SendEmailConnections.Attachments>
+          <InArgument x:TypeArguments="scg:IEnumerable(upr:IResource)" />
+        </uga:SendEmailConnections.Attachments>
+        <uga:SendEmailConnections.AttachmentsBackup>
+          <usau:BackupSlot x:TypeArguments="ugage:AttachmentInputMode" StoredValue="UseExisting">
+            <usau:BackupSlot.BackupValues>
+              <scg:Dictionary x:TypeArguments="ugage:AttachmentInputMode, scg:List(x:Object)" />
+            </usau:BackupSlot.BackupValues>
+          </usau:BackupSlot>
+        </uga:SendEmailConnections.AttachmentsBackup>
+        <uga:SendEmailConnections.InputTypeBackup>
+          <usau:BackupSlot x:TypeArguments="ugage:BodyInputType" StoredValue="HTML">
+            <usau:BackupSlot.BackupValues>
+              <scg:Dictionary x:TypeArguments="ugage:BodyInputType, scg:List(x:Object)" />
+            </usau:BackupSlot.BackupValues>
+          </usau:BackupSlot>
+        </uga:SendEmailConnections.InputTypeBackup>
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </uga:SendEmailConnections>
+    </Sequence>
+  </Sequence>
+</Activity>

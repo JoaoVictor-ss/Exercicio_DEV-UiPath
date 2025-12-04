@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="cZFFnJK7UUOwUw15dgz7jQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="docs.google.com/forms/d/e/1FAIpQLSfeipT28tkGgCO7ARz7jd6LiTsORZQXjAOzeF4Uodai8W8R6A/viewform" CVScreenId="63efdb7f-5841-460a-a932-c69fc95b7cc0" CvElementArea="587, 564, 31, 32" CvType="RadioButton" DesignTimeRectangle="591, 567, 25, 25" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;form&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;span&amp;gt;div&amp;gt;div&amp;gt;label&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='i67' tag='DIV' /&gt;" Guid="4e7e39ce-8412-4a06-ad48-808c0b0d05e5" ScopeSelectorArgument="&lt;html app='msedge.exe' title='formulario dev' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="63efdb7f-5841-460a-a932-c69fc95b7cc0" CvTextArea="629, 569, 53, 18" CvTextArgument="Ganha" CvType="Text" DesignTimeRectangle="631, 567, 52, 25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Ganha' tag='SPAN' type='' class='aDTYNe snByac OvPDhc OIC90c' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Ganha' /&gt;" Guid="6717ca6b-8e17-46b9-a0d6-531a8ede9e6c" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="708c27aacd5c981e8dce5ced58bcaba9.png" xmlns="">0td3BZ0j5MUmqCwsfnM7xpA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

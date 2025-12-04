@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="poSr75UeZkeljwF96zTnZA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="docs.google.com/forms/d/e/1FAIpQLSfeipT28tkGgCO7ARz7jd6LiTsORZQXjAOzeF4Uodai8W8R6A/viewform" CVScreenId="d3e9f863-7270-41de-b905-f26dcefb3e9b" CvElementArea="587, 847, 374, 40" CvType="InputBox" DesignTimeRectangle="591, 854, 369, 30" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-labelledby='i21 i24' tag='INPUT' type='text' class='whsOnd zHQkBf' aaname='' matching:aria-labelledby='fuzzy' fuzzylevel:aria-labelledby='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="34e65177-5691-4ae1-8f58-6b03afee6a3b" IsResponsive="True" ScopeSelectorArgument="&lt;html app='msedge.exe' title='formulario dev' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="d3e9f863-7270-41de-b905-f26dcefb3e9b" CvTextArea="589, 792, 53, 21" CvTextArgument="Stage" CvType="Text" DesignTimeRectangle="591, 787, 51, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='i21' tag='SPAN' type='' class='M7eMe' aaname='Stage' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Stage' /&gt;" Guid="3aede0b3-f1b6-4d1c-9bbf-280eff3bfc15" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d0ce5dc33b6afcc63d9a24996517e1a1.png" xmlns="">0WObl2rlS10Sp8DnJlmfkkA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

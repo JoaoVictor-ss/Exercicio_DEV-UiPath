@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Sim",
+  "Type": "Element",
+  "Id": "U15jteU5U0S-zBIx-Xb9aw",
+  "Reference": "3-CTWvlfJUGa2X2XvouTTQ/U15jteU5U0S-zBIx-Xb9aw",
+  "ParentRef": "3-CTWvlfJUGa2X2XvouTTQ/okUv9JcfP0qs-ANISkT4uQ",
+  "Created": "2025-12-04T04:45:07.2696851Z",
+  "Updated": "2025-12-04T04:45:07.2696851Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Ex JPY...",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "GV5OcqZXZEGLQzjR9M83rA",
+  "Reference": "3-CTWvlfJUGa2X2XvouTTQ/GV5OcqZXZEGLQzjR9M83rA",
+  "ParentRef": "3-CTWvlfJUGa2X2XvouTTQ/okUv9JcfP0qs-ANISkT4uQ",
+  "Created": "2025-12-04T04:46:27.5375095Z",
+  "Updated": "2025-12-04T04:46:27.5375095Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

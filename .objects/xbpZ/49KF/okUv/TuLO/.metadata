@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Apenas o número(2)",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "TuLOEYt-AEi03RZWQj3maA",
+  "Reference": "3-CTWvlfJUGa2X2XvouTTQ/TuLOEYt-AEi03RZWQj3maA",
+  "ParentRef": "3-CTWvlfJUGa2X2XvouTTQ/okUv9JcfP0qs-ANISkT4uQ",
+  "Created": "2025-12-04T04:10:10.1886432Z",
+  "Updated": "2025-12-04T04:10:10.1886432Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

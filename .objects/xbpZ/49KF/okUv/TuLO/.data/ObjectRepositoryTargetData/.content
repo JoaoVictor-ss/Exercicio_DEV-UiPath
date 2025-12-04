@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="jjsr9Muv4UK1Ltq8coDN_g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="docs.google.com/forms/d/e/1FAIpQLSe8bucitMAeb-ELVbYmYodNJsgQs5P5wRXHT68lqFx79a6-Qg/viewform" CVScreenId="65ee9ca6-3d53-4a86-84d5-db871530e266" CvElementArea="586, 415, 375, 40" CvType="InputBox" DesignTimeRectangle="591, 424, 369, 30" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-labelledby='i41 i44' tag='INPUT' type='text' class='whsOnd zHQkBf' aaname='' matching:aria-labelledby='fuzzy' fuzzylevel:aria-labelledby='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="df31fd99-f4a6-47a1-ad08-4616a661aec9" IsResponsive="True" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Exercício DEV - UIPATH' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="65ee9ca6-3d53-4a86-84d5-db871530e266" CvTextArea="587, 362, 146, 20" CvTextArgument="Apenas O numero" CvType="Text" DesignTimeRectangle="591, 359, 143, 27" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='i42' tag='DIV' type='' class='gubaDc OIC90c RjsPE' aaname='Apenas o numero' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Apenas o numero' /&gt;" Guid="aadcd78b-69c3-4f89-9306-0619e7b3558a" SearchSteps="FuzzySelector, CV" />
+          <Target CVScreenId="65ee9ca6-3d53-4a86-84d5-db871530e266" CvTextArea="589, 329, 84, 18" CvTextArgument="List Price" CvType="Text" DesignTimeRectangle="591, 324, 82, 30" FuzzySelectorArgument="&lt;webctrl parentid='i41' tag='SPAN' type='' class='M7eMe' aaname='List Price' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='List Price' /&gt;" Guid="1dd34142-8341-4a7e-9359-2865b9e81205" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="a9b42ede2ed5253ab595839a3210ef76.png" xmlns="">0n3TXoi_2b0Wfa0NyfiL8JQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

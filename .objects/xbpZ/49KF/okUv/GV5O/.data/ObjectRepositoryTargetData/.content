@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="dv2M4NgL60-792mBVXb7YQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="docs.google.com/forms/d/e/1FAIpQLSfeipT28tkGgCO7ARz7jd6LiTsORZQXjAOzeF4Uodai8W8R6A/viewform" CVScreenId="befd163b-ddf1-410d-8c1c-96fa3dc78d7c" CvElementArea="585, 537, 376, 40" CvType="InputBox" DesignTimeRectangle="591, 544, 369, 30" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-labelledby='i57 i60' tag='INPUT' type='text' class='whsOnd zHQkBf' aaname='' matching:aria-labelledby='fuzzy' fuzzylevel:aria-labelledby='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="d967df18-8ce5-4148-9c01-09cb8b13fd66" ScopeSelectorArgument="&lt;html app='msedge.exe' title='formulario dev' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="befd163b-ddf1-410d-8c1c-96fa3dc78d7c" CvTextArea="589, 485, 74, 17" CvTextArgument="Ex: JPY..." CvType="Text" DesignTimeRectangle="591, 457, 283, 50" FuzzySelectorArgument="&lt;webctrl id='i58' tag='DIV' type='' class='gubaDc OIC90c RjsPE' aaname='Ex: JPY...' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Ex: JPY...' /&gt;" Guid="fc33d265-243f-49c4-b42e-0c03f3087562" SearchSteps="FuzzySelector, CV" />
+          <Target CVScreenId="befd163b-ddf1-410d-8c1c-96fa3dc78d7c" CvTextArea="589, 427, 286, 22" CvTextArgument="Qual a moeda da oportunidade?" CvType="Text" DesignTimeRectangle="591, 422, 283, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='i57' tag='SPAN' type='' class='M7eMe' aaname='Qual a moeda da oportunidade?' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Qual a moeda da oportunidade?' /&gt;" Guid="9ee35bac-eca5-4ba8-8bb6-5ffafd7bd124" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="da4b2743f3adfeea58544cdb0bae2109.png" xmlns="">0X-tLSK_cAE2kweQCPryv6Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

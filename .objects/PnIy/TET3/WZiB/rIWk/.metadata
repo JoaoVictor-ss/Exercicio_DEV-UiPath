@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Account NameCountryOppo…",
+  "Type": "Element",
+  "Id": "rIWk1Vb7t0uB1eynnLy_sA",
+  "Reference": "3-CTWvlfJUGa2X2XvouTTQ/rIWk1Vb7t0uB1eynnLy_sA",
+  "ParentRef": "3-CTWvlfJUGa2X2XvouTTQ/WZiBl9prUEqLx0fCJpa9jQ",
+  "Created": "2025-12-04T02:48:54.2792662Z",
+  "Updated": "2025-12-04T02:48:54.2792662Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

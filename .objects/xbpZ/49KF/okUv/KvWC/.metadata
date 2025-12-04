@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Perdida",
+  "Type": "Element",
+  "Id": "KvWCbyeJskqjpNejfwIHZw",
+  "Reference": "3-CTWvlfJUGa2X2XvouTTQ/KvWCbyeJskqjpNejfwIHZw",
+  "ParentRef": "3-CTWvlfJUGa2X2XvouTTQ/okUv9JcfP0qs-ANISkT4uQ",
+  "Created": "2025-12-04T04:55:17.7334576Z",
+  "Updated": "2025-12-04T04:55:17.7334576Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

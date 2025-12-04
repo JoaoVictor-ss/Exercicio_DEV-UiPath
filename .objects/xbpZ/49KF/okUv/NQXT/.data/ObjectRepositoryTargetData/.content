@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="iufy1WFoKUm1YLf-2ukRig" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="docs.google.com/forms/d/e/1FAIpQLSfeipT28tkGgCO7ARz7jd6LiTsORZQXjAOzeF4Uodai8W8R6A/viewform" CVScreenId="977a4ce5-5bc5-4edc-8c86-b8f4cb5117e4" CvElementArea="557, 749, 115, 48" CvTextArea="587, 762, 55, 18" CvTextArgument="Enviar" CvType="Button" DesignTimeRectangle="559, 750, 112, 45" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;form&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;span' tag='SPAN' /&gt;" Guid="1a79a459-201d-490c-af7f-2c4fd8343129" ScopeSelectorArgument="&lt;html app='msedge.exe' title='formulario dev' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="977a4ce5-5bc5-4edc-8c86-b8f4cb5117e4" CvTextArea="1197, 764, 152, 20" CvTextArgument="Limpar formulário" CvType="Text" DesignTimeRectangle="1199, 750, 151, 45" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Limpar formulário' tag='SPAN' type='' class='NPEfkd RveJvd snByac' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Limpar formulário' /&gt;" Guid="6ce8eff2-98b3-48e2-a350-af3999444da8" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="5dd9e1dbfa1261f833ced939122529bf.png" xmlns="">07Hy8GhmD1Eu8N9jQX-jF5w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

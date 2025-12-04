@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge formulario dev",
+  "Type": "App",
+  "Id": "xbpZGm1lrk2yn_YoUT9pkg",
+  "Reference": "3-CTWvlfJUGa2X2XvouTTQ/xbpZGm1lrk2yn_YoUT9pkg",
+  "Created": "2025-12-04T04:03:42.9516314Z",
+  "Updated": "2025-12-04T04:03:42.9516314Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
